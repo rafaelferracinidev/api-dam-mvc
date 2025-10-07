@@ -1,0 +1,12 @@
+# Pastas de ambiente virtual
+venv/
+__pycache__/
+
+# Arquivos do Python
+*.pyc
+.env
+.pytest_cache/
+
+# Banco de Dados
+project.db
+*.sqlite

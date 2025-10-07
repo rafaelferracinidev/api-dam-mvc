@@ -1,0 +1,5 @@
+Flask		
+Flask-SQLAlchemy		
+Flask-Smorest # Para documentação Swagger		
+marshmallow # Necessário pelo Flask-Smorest para Schemas		
+gunicorn # Para rodar a aplicação no Docker
