@@ -9,4 +9,4 @@ __pycache__/
 
 # Banco de Dados
 project.db
-*.sqlite
+*.sqlite.venv/

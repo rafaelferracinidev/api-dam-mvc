@@ -1,5 +1,5 @@
 # models/professor_model.py
-from app import db # Importamos a instância do banco de dados (será inicializada no app.py)
+from extensions import db
 
 class Professor(db.Model):
     # Entidade Professor

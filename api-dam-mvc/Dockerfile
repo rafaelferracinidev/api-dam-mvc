@@ -1,5 +1,5 @@
-# Usa a imagem oficial do Python 3.11 Slim
-FROM python:3.11-slim
+# Usa a imagem oficial do Python 3.12 Slim
+FROM python:3.12-slim
 
 # Define o diretório de trabalho
 WORKDIR /app

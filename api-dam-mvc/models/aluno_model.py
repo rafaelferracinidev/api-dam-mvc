@@ -1,6 +1,5 @@
 # models/aluno_model.py
-from app import db
-from sqlalchemy import Date # Importa para o tipo Date
+from extensions import db
 
 class Aluno(db.Model):
     # Entidade Aluno
@@ -14,7 +13,6 @@ class Aluno(db.Model):
     media_final = db.Column(db.Float)
 
     # Chave Estrangeira (FK) para Turma (One-to-Many)
-    # [cite_start]Relaciona-se com Turma(id) [cite: 10]
     turma_id = db.Column(db.Integer, db.ForeignKey('turma.id'), nullable=False)
 
     def __repr__(self):

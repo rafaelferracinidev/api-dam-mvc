@@ -1,15 +1,16 @@
 import os
 
-# Define a pasta raiz do projeto, garantindo que o caminho do BD seja absoluto
 BASEDIR = os.path.abspath(os.path.dirname(__file__))
 
-class Config:
-    # Chave Secreta: Usada pelo Flask para segurança.
-    SECRET_KEY = os.environ.get('SECRET_KEY') or 'sua-chave-secreta-forte-aqui'
 
-    # Configuração do SQLAlchemy: Define o banco de dados SQLite.
-    # O arquivo 'project.db' será criado na raiz do seu projeto.
-    SQLALCHEMY_DATABASE_URI = 'sqlite:///' + os.path.join(BASEDIR, 'project.db')
-    
-    # Desativa o rastreamento de modificações para otimizar.
+class Config:
+    SECRET_KEY = os.environ.get("SECRET_KEY", "troque-esta-chave")
+    SQLALCHEMY_DATABASE_URI = os.environ.get("DATABASE_URL", "sqlite:///" + os.path.join(BASEDIR, "project.db"))
     SQLALCHEMY_TRACK_MODIFICATIONS = False
+
+    API_TITLE = "API DAM - Professores, Turmas e Alunos"
+    API_VERSION = "v1"
+    OPENAPI_VERSION = "3.0.3"
+    OPENAPI_URL_PREFIX = "/"
+    OPENAPI_SWAGGER_UI_PATH = "/swagger-ui"
+    OPENAPI_SWAGGER_UI_URL = "https://cdn.jsdelivr.net/npm/swagger-ui-dist/"

@@ -1,5 +1,5 @@
 # models/turma_model.py
-from app import db
+from extensions import db
 
 class Turma(db.Model):
     # Entidade Turma
@@ -9,7 +9,6 @@ class Turma(db.Model):
     ativo = db.Column(db.Boolean, default=True)
 
     # Chave Estrangeira (FK) para Professor (One-to-Many)
-    # [cite_start]Relaciona-se com Professor(id) [cite: 10]
     professor_id = db.Column(db.Integer, db.ForeignKey('professor.id'), nullable=False)
 
     # Relacionamento One-to-Many: Uma turma pode ter vários alunos
